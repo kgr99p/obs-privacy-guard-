@@ -1,0 +1,8 @@
+mss>=9.0.0
+numpy>=1.24.0
+opencv-python>=4.8.0
+Pillow>=10.0.0
+pyyaml>=6.0
+pywin32>=306
+winocr>=0.1.6
+obs-websocket-py>=1.0

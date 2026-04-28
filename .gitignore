@@ -1,0 +1,18 @@
+# 개인 설정 — 절대 커밋 금지
+config.yaml
+
+# 로그
+*.log
+ocr_dump.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
